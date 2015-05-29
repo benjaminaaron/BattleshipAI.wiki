@@ -1,1 +1,0 @@
-![](https://dl.dropboxusercontent.com/u/1331728/BattleshipAI_wiki_ressources/playerInheritance.png)
